@@ -1,0 +1,654 @@
+[
+  {
+    "kanji": "一",
+    "meaning": "one"
+  },
+  {
+    "kanji": "二",
+    "meaning": "two"
+  },
+  {
+    "kanji": "三",
+    "meaning": "three"
+  },
+  {
+    "kanji": "四",
+    "meaning": "four"
+  },
+  {
+    "kanji": "五",
+    "meaning": "five"
+  },
+  {
+    "kanji": "六",
+    "meaning": "six"
+  },
+  {
+    "kanji": "七",
+    "meaning": "seven"
+  },
+  {
+    "kanji": "八",
+    "meaning": "eight"
+  },
+  {
+    "kanji": "九",
+    "meaning": "nine"
+  },
+  {
+    "kanji": "十",
+    "meaning": "ten"
+  },
+  {
+    "kanji": "人",
+    "meaning": "person, human"
+  },
+  {
+    "kanji": "日",
+    "meaning": "sun, day"
+  },
+  {
+    "kanji": "月",
+    "meaning": "moon, month"
+  },
+  {
+    "kanji": "水",
+    "meaning": "water"
+  },
+  {
+    "kanji": "火",
+    "meaning": "fire"
+  },
+  {
+    "kanji": "木",
+    "meaning": "tree, wood"
+  },
+  {
+    "kanji": "金",
+    "meaning": "gold, money"
+  },
+  {
+    "kanji": "土",
+    "meaning": "earth, soil"
+  },
+  {
+    "kanji": "山",
+    "meaning": "mountain"
+  },
+  {
+    "kanji": "川",
+    "meaning": "river"
+  },
+  {
+    "kanji": "田",
+    "meaning": "field"
+  },
+  {
+    "kanji": "空",
+    "meaning": "sky, empty"
+  },
+  {
+    "kanji": "花",
+    "meaning": "flower"
+  },
+  {
+    "kanji": "草",
+    "meaning": "grass"
+  },
+  {
+    "kanji": "虫",
+    "meaning": "insect, bug"
+  },
+  {
+    "kanji": "犬",
+    "meaning": "dog"
+  },
+  {
+    "kanji": "猫",
+    "meaning": "cat"
+  },
+  {
+    "kanji": "魚",
+    "meaning": "fish"
+  },
+  {
+    "kanji": "鳥",
+    "meaning": "bird"
+  },
+  {
+    "kanji": "馬",
+    "meaning": "horse"
+  },
+  {
+    "kanji": "牛",
+    "meaning": "cow"
+  },
+  {
+    "kanji": "雨",
+    "meaning": "rain"
+  },
+  {
+    "kanji": "雪",
+    "meaning": "snow"
+  },
+  {
+    "kanji": "風",
+    "meaning": "wind"
+  },
+  {
+    "kanji": "石",
+    "meaning": "stone"
+  },
+  {
+    "kanji": "竹",
+    "meaning": "bamboo"
+  },
+  {
+    "kanji": "糸",
+    "meaning": "thread"
+  },
+  {
+    "kanji": "車",
+    "meaning": "car, vehicle"
+  },
+  {
+    "kanji": "門",
+    "meaning": "gate"
+  },
+  {
+    "kanji": "学",
+    "meaning": "study, learn"
+  },
+  {
+    "kanji": "生",
+    "meaning": "life, birth"
+  },
+  {
+    "kanji": "先",
+    "meaning": "before, ahead"
+  },
+  {
+    "kanji": "名",
+    "meaning": "name"
+  },
+  {
+    "kanji": "年",
+    "meaning": "year"
+  },
+  {
+    "kanji": "時",
+    "meaning": "time, hour"
+  },
+  {
+    "kanji": "本",
+    "meaning": "book, origin"
+  },
+  {
+    "kanji": "手",
+    "meaning": "hand"
+  },
+  {
+    "kanji": "足",
+    "meaning": "foot, leg"
+  },
+  {
+    "kanji": "目",
+    "meaning": "eye"
+  },
+  {
+    "kanji": "口",
+    "meaning": "mouth"
+  },
+  {
+    "kanji": "耳",
+    "meaning": "ear"
+  },
+  {
+    "kanji": "心",
+    "meaning": "heart, mind"
+  },
+  {
+    "kanji": "力",
+    "meaning": "power, strength"
+  },
+  {
+    "kanji": "体",
+    "meaning": "body"
+  },
+  {
+    "kanji": "女",
+    "meaning": "woman, female"
+  },
+  {
+    "kanji": "男",
+    "meaning": "man, male"
+  },
+  {
+    "kanji": "子",
+    "meaning": "child"
+  },
+  {
+    "kanji": "父",
+    "meaning": "father"
+  },
+  {
+    "kanji": "母",
+    "meaning": "mother"
+  },
+  {
+    "kanji": "兄",
+    "meaning": "older brother"
+  },
+  {
+    "kanji": "弟",
+    "meaning": "younger brother"
+  },
+  {
+    "kanji": "姉",
+    "meaning": "older sister"
+  },
+  {
+    "kanji": "妹",
+    "meaning": "younger sister"
+  },
+  {
+    "kanji": "友",
+    "meaning": "friend"
+  },
+  {
+    "kanji": "愛",
+    "meaning": "love"
+  },
+  {
+    "kanji": "思",
+    "meaning": "think"
+  },
+  {
+    "kanji": "知",
+    "meaning": "know"
+  },
+  {
+    "kanji": "書",
+    "meaning": "write"
+  },
+  {
+    "kanji": "読",
+    "meaning": "read"
+  },
+  {
+    "kanji": "見",
+    "meaning": "see, look"
+  },
+  {
+    "kanji": "聞",
+    "meaning": "hear, listen"
+  },
+  {
+    "kanji": "話",
+    "meaning": "talk, speak"
+  },
+  {
+    "kanji": "食",
+    "meaning": "eat"
+  },
+  {
+    "kanji": "飲",
+    "meaning": "drink"
+  },
+  {
+    "kanji": "買",
+    "meaning": "buy"
+  },
+  {
+    "kanji": "売",
+    "meaning": "sell"
+  },
+  {
+    "kanji": "行",
+    "meaning": "go"
+  },
+  {
+    "kanji": "来",
+    "meaning": "come"
+  },
+  {
+    "kanji": "帰",
+    "meaning": "return"
+  },
+  {
+    "kanji": "入",
+    "meaning": "enter"
+  },
+  {
+    "kanji": "出",
+    "meaning": "exit, go out"
+  },
+  {
+    "kanji": "立",
+    "meaning": "stand"
+  },
+  {
+    "kanji": "座",
+    "meaning": "sit"
+  },
+  {
+    "kanji": "走",
+    "meaning": "run"
+  },
+  {
+    "kanji": "歩",
+    "meaning": "walk"
+  },
+  {
+    "kanji": "開",
+    "meaning": "open"
+  },
+  {
+    "kanji": "閉",
+    "meaning": "close"
+  },
+  {
+    "kanji": "住",
+    "meaning": "live, reside"
+  },
+  {
+    "kanji": "作",
+    "meaning": "make, create"
+  },
+  {
+    "kanji": "使",
+    "meaning": "use"
+  },
+  {
+    "kanji": "働",
+    "meaning": "work"
+  },
+  {
+    "kanji": "始",
+    "meaning": "begin, start"
+  },
+  {
+    "kanji": "終",
+    "meaning": "end, finish"
+  },
+  {
+    "kanji": "朝",
+    "meaning": "morning"
+  },
+  {
+    "kanji": "昼",
+    "meaning": "noon"
+  },
+  {
+    "kanji": "夜",
+    "meaning": "night"
+  },
+  {
+    "kanji": "今",
+    "meaning": "now"
+  },
+  {
+    "kanji": "新",
+    "meaning": "new"
+  },
+  {
+    "kanji": "古",
+    "meaning": "old"
+  },
+  {
+    "kanji": "高",
+    "meaning": "tall, high"
+  },
+  {
+    "kanji": "低",
+    "meaning": "low"
+  },
+  {
+    "kanji": "広",
+    "meaning": "wide, broad"
+  },
+  {
+    "kanji": "小",
+    "meaning": "small"
+  },
+  {
+    "kanji": "大",
+    "meaning": "big, large"
+  },
+  {
+    "kanji": "長",
+    "meaning": "long, leader"
+  },
+  {
+    "kanji": "短",
+    "meaning": "short"
+  },
+  {
+    "kanji": "白",
+    "meaning": "white"
+  },
+  {
+    "kanji": "黒",
+    "meaning": "black"
+  },
+  {
+    "kanji": "赤",
+    "meaning": "red"
+  },
+  {
+    "kanji": "青",
+    "meaning": "blue"
+  },
+  {
+    "kanji": "黄",
+    "meaning": "yellow"
+  },
+  {
+    "kanji": "緑",
+    "meaning": "green"
+  },
+  {
+    "kanji": "天",
+    "meaning": "heaven, sky"
+  },
+  {
+    "kanji": "気",
+    "meaning": "spirit, air"
+  },
+  {
+    "kanji": "電",
+    "meaning": "electricity"
+  },
+  {
+    "kanji": "音",
+    "meaning": "sound"
+  },
+  {
+    "kanji": "楽",
+    "meaning": "music, comfort"
+  },
+  {
+    "kanji": "歌",
+    "meaning": "song"
+  },
+  {
+    "kanji": "絵",
+    "meaning": "picture, drawing"
+  },
+  {
+    "kanji": "色",
+    "meaning": "color"
+  },
+  {
+    "kanji": "形",
+    "meaning": "shape"
+  },
+  {
+    "kanji": "文",
+    "meaning": "sentence, text"
+  },
+  {
+    "kanji": "語",
+    "meaning": "language, word"
+  },
+  {
+    "kanji": "英",
+    "meaning": "England, English"
+  },
+  {
+    "kanji": "国",
+    "meaning": "country, nation"
+  },
+  {
+    "kanji": "市",
+    "meaning": "city, market"
+  },
+  {
+    "kanji": "町",
+    "meaning": "town"
+  },
+  {
+    "kanji": "村",
+    "meaning": "village"
+  },
+  {
+    "kanji": "道",
+    "meaning": "road, way"
+  },
+  {
+    "kanji": "家",
+    "meaning": "house, home"
+  },
+  {
+    "kanji": "屋",
+    "meaning": "shop, roof"
+  },
+  {
+    "kanji": "店",
+    "meaning": "store, shop"
+  },
+  {
+    "kanji": "所",
+    "meaning": "place"
+  },
+  {
+    "kanji": "会",
+    "meaning": "meet, society"
+  },
+  {
+    "kanji": "社",
+    "meaning": "company, shrine"
+  },
+  {
+    "kanji": "寺",
+    "meaning": "temple"
+  },
+  {
+    "kanji": "神",
+    "meaning": "god, spirit"
+  },
+  {
+    "kanji": "森",
+    "meaning": "forest"
+  },
+  {
+    "kanji": "林",
+    "meaning": "woods"
+  },
+  {
+    "kanji": "葉",
+    "meaning": "leaf"
+  },
+  {
+    "kanji": "根",
+    "meaning": "root"
+  },
+  {
+    "kanji": "実",
+    "meaning": "fruit, truth"
+  },
+  {
+    "kanji": "光",
+    "meaning": "light"
+  },
+  {
+    "kanji": "影",
+    "meaning": "shadow"
+  },
+  {
+    "kanji": "星",
+    "meaning": "star"
+  },
+  {
+    "kanji": "雲",
+    "meaning": "cloud"
+  },
+  {
+    "kanji": "雷",
+    "meaning": "thunder"
+  },
+  {
+    "kanji": "南",
+    "meaning": "south"
+  },
+  {
+    "kanji": "北",
+    "meaning": "north"
+  },
+  {
+    "kanji": "東",
+    "meaning": "east"
+  },
+  {
+    "kanji": "西",
+    "meaning": "west"
+  },
+  {
+    "kanji": "右",
+    "meaning": "right"
+  },
+  {
+    "kanji": "左",
+    "meaning": "left"
+  },
+  {
+    "kanji": "上",
+    "meaning": "up, above"
+  },
+  {
+    "kanji": "下",
+    "meaning": "down, below"
+  },
+  {
+    "kanji": "中",
+    "meaning": "middle, inside"
+  },
+  {
+    "kanji": "外",
+    "meaning": "outside"
+  },
+  {
+    "kanji": "前",
+    "meaning": "before, front"
+  },
+  {
+    "kanji": "後",
+    "meaning": "after, behind"
+  },
+  {
+    "kanji": "間",
+    "meaning": "between, interval"
+  },
+  {
+    "kanji": "方",
+    "meaning": "direction, person"
+  },
+  {
+    "kanji": "面",
+    "meaning": "face, surface"
+  },
+  {
+    "kanji": "頭",
+    "meaning": "head"
+  }
+]

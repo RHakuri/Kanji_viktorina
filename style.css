@@ -1,0 +1,75 @@
+/* General layout */
+body {
+  background: linear-gradient(to bottom right, #22d691, #023920);
+  color: #ffffff;
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.quiz-container {
+  text-align: center;
+  background: rgba(0, 249, 207, 0.252);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 150px rgb(0, 255, 251);
+  width: 320px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+
+#kanji-display {
+  font-size: 100px;
+  margin: 20px 0;
+}
+
+.buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.answer-btn {
+  background: #333;
+  color: #fff;
+  border: none;
+  font-size: 18px;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.answer-btn:hover {
+  background: #444;
+  transform: scale(1.05);
+}
+
+#result {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  height: 1.5em;
+}
+
+#next-btn {
+  background: #0078d7;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#next-btn:hover {
+  background: #00d0cc;
+}
